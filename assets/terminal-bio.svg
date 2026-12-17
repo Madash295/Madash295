@@ -1,0 +1,72 @@
+<svg width="820" height="262" viewBox="0 0 820 262" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#00bbf9"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1422"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; font-size: 13.5px; }
+    .title { font-family: 'Fira Code', Consolas, monospace; font-size: 12px; fill: #8b949e; }
+    .prompt { fill: #00f5d4; font-weight: 700; }
+    .cmd { fill: #e6edf3; }
+    .key { fill: #a78bfa; }
+    .str { fill: #38f9d7; }
+    .arr { fill: #f472b6; }
+    .brace { fill: #64748b; }
+    .blink { animation: blink 1s step-end infinite; }
+    .line1 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.2s; }
+    .line2 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.5s; }
+    .line3 { opacity: 0; animation: fadeIn 0.4s ease forwards 0.8s; }
+    .line4 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.1s; }
+    .line5 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.4s; }
+    .line6 { opacity: 0; animation: fadeIn 0.4s ease forwards 1.7s; }
+    .line7 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.0s; }
+    .line8 { opacity: 0; animation: fadeIn 0.4s ease forwards 2.3s; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes fadeIn { to { opacity: 1; } }
+  </style>
+
+  <!-- Outer neon frame -->
+  <rect x="2" y="2" width="816" height="258" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8"/>
+  <!-- Title bar -->
+  <path d="M2 16C2 8.26801 8.26801 2 16 2H804C811.732 2 818 8.26801 818 16V38H2V16Z" fill="#161b2a"/>
+  <line x1="2" y1="38" x2="818" y2="38" stroke="#262f45" stroke-width="1"/>
+  <!-- Window controls -->
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="410" y="24" text-anchor="middle" class="title">ashir@madash295: ~/software-engineer</text>
+
+  <!-- Terminal content -->
+  <g class="mono">
+    <text x="24" y="66" class="line1">
+      <tspan class="prompt">ashir@dev:~$</tspan> <tspan class="cmd">cat engineer.json</tspan>
+    </text>
+    <text x="24" y="92" class="line2"><tspan class="brace">{</tspan></text>
+    <text x="44" y="116" class="line3">
+      <tspan class="key">"name"</tspan><tspan class="brace">: </tspan><tspan class="str">"Ashir Ali"</tspan><tspan class="brace">,</tspan>
+    </text>
+    <text x="44" y="140" class="line4">
+      <tspan class="key">"title"</tspan><tspan class="brace">: </tspan><tspan class="str">"Software Engineer"</tspan><tspan class="brace">,</tspan>
+    </text>
+    <text x="44" y="164" class="line5">
+      <tspan class="key">"specialties"</tspan><tspan class="brace">: [</tspan><tspan class="arr">"Android (Kotlin)"</tspan><tspan class="brace">, </tspan><tspan class="arr">".NET Backend (C#)"</tspan><tspan class="brace">, </tspan><tspan class="arr">"Game Dev (Unity)"</tspan><tspan class="brace">],</tspan>
+    </text>
+    <text x="44" y="188" class="line6">
+      <tspan class="key">"databases"</tspan><tspan class="brace">: [</tspan><tspan class="arr">"PostgreSQL"</tspan><tspan class="brace">, </tspan><tspan class="arr">"Room DB"</tspan><tspan class="brace">, </tspan><tspan class="arr">"SQL Server"</tspan><tspan class="brace">],</tspan>
+    </text>
+    <text x="44" y="212" class="line7">
+      <tspan class="key">"location"</tspan><tspan class="brace">: </tspan><tspan class="str">"Rawalpindi, Pakistan"</tspan>
+    </text>
+    <text x="24" y="234" class="line8"><tspan class="brace">}</tspan></text>
+    <text x="24" y="252" class="line8">
+      <tspan class="prompt">ashir@dev:~$</tspan> <tspan class="cmd blink">█</tspan>
+    </text>
+  </g>
+</svg>
